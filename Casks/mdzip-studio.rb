@@ -2,8 +2,8 @@ cask "mdzip-studio" do
   # The release workflow in mdzip-project/mdzip-studio (bump-tap.yml) rewrites
   # `version` and `sha256` on every published release. The all-zero sha256 below
   # is a placeholder until the first automated bump; do not install from it.
-  version "1.9.0"
-  sha256 "fff28f7450f53e206b0dfe3fffd7ba3ae38f7f7cdc19d4a6b93dd2d6ed183b22"
+  version "1.9.1"
+  sha256 "31c241a5546e92671978cf9de0d970bb006aa54b5cfbed7d2d4b92810dd7638f"
 
   url "https://github.com/mdzip-project/mdzip-studio/releases/download/v#{version}/MDZip-Studio-#{version}-universal.dmg"
   name "MDZip Studio"
