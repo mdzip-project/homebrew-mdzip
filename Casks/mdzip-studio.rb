@@ -15,14 +15,17 @@ cask "mdzip-studio" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "MDZip Studio.app"
 
   zap trash: [
-    "~/Library/Application Support/MDZip Studio",
+    "~/Library/Application Scripts/org.mdzip.studio.preview",
+    "~/Library/Application Support/mdzip-studio",
+    "~/Library/Caches/mdzip-studio-updater",
     "~/Library/Caches/org.mdzip.studio",
     "~/Library/Caches/org.mdzip.studio.ShipIt",
+    "~/Library/Containers/org.mdzip.studio.preview",
     "~/Library/Preferences/org.mdzip.studio.plist",
     "~/Library/Saved Application State/org.mdzip.studio.savedState",
   ]
